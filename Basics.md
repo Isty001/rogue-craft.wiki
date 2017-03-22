@@ -1,7 +1,3 @@
-* Basics
-   * [Environment, debug mode, tests](#environment)
-   * [Memory management](#memory-management)
-
 ## <a name="#environment">Environment, debug mode, tests</a>
 
 Currently only two compile time environment variables are required. The first one is `DIR_CONFIG` where the [JSON data/definitions](#json-config) are located. The other is `DIR_CACHE`, where binary data is dumped. There are two more optional macros that can be defined. When installed, `DIR_CONFIG` will be at `~/.config/rogue-craft`, and `DIR_CACHE` at `~/.cache/rogue-craft`.
