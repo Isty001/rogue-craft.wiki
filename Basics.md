@@ -1,9 +1,6 @@
 * Basics
    * [Environment, debug mode, tests](#environment)
    * [Memory management](#memory-management)
-* Configurations Config
-   * [JSON](#json-config)
-
 
 ## <a name="#environment">Environment, debug mode, tests</a>
 
@@ -19,8 +16,4 @@ For compiling the code, `gcc`, with `c11` support, `pthread` and `ncursesw` dev 
 ## <a name="#memory-management">Memory management</a>
 
 As mentioned above, allocated memory is tracked in debug mode, but for this, the two wrapper functions `allocate` and `release`, located in `util.h` must be used instead of `malloc` and `free`. There are some cases when we need to use a lot of instances of the same object, in those cases a the hundreds of allocations wouldn't be too efficient, and could be painful to track them. These objects have their own `MemPool`, for its very simple API, click [here](https://github.com/Isty001/mem-pool)
-
-
-## <a name="#json-config">JSON Configurations</a>
-
 
