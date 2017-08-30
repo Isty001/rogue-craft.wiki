@@ -10,7 +10,7 @@
 * **f** - Use the selected item
 * **i** - Open your inventory
 * **wasd** - Navigate in the opened inventory
-* **1-5** - When the inventory is not opened, you can select the item on the shortcut
+* **1-5** - When the inventory is not opened, you can select the item on the given shortcut
 
 ### Misc:
 * **F2** - Close the panel(s) if opened, otherwise exit the game
